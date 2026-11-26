@@ -54,7 +54,7 @@ const saidil = {
 <h2>📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="180" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=saidill&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
   <img height="180" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
